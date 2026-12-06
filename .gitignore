@@ -1,0 +1,12 @@
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.aac
+*.m4a
+production/
+voice/
+slots/
+previews/
+__pycache__/
